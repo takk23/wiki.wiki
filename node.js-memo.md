@@ -25,6 +25,8 @@ Warning:  No such file or directory
 curl: (23) Failed writing body (0 != 978)
 download failed: https://nodejs.org/dist/v14.15.1/node-v14.15.1-darwin-x64.tar.gz
 
-// 推奨版をインストールがエラーとなる。
+// 推奨版をインストールがエラーとなる。ディレクトリがないから。
 // https://nodejs.org/ja/
+$ mkdir -p ~/.nodebrew/src
+$ nodebrew install-binary v14.15.1
 ```
