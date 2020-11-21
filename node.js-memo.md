@@ -12,8 +12,19 @@ Homebrew/homebrew-core (git revision 1550b35; last commit 2020-11-21)
 
 $ brew install nodebrew
 
-$ brew update nodebrew
+$ brew upgrade nodebrew
 
-nodebrew ls-remote
+$ nodebrew ls-remote
 
+$ nodebrew install-binary v14.15.1
+Fetching: https://nodejs.org/dist/v14.15.1/node-v14.15.1-darwin-x64.tar.gz
+Warning: Failed to create the file 
+Warning: /Users/takashi/.nodebrew/src/v14.15.1/node-v14.15.1-darwin-x64.tar.gz:
+Warning:  No such file or directory
+                                                                                                                           0.0%
+curl: (23) Failed writing body (0 != 978)
+download failed: https://nodejs.org/dist/v14.15.1/node-v14.15.1-darwin-x64.tar.gz
+
+// 推奨版をインストールがエラーとなる。
+// https://nodejs.org/ja/
 ```
